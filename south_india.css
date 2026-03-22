@@ -1,0 +1,277 @@
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(to right,#e3f2fd,#fffde7);
+}
+
+/* HEADER */
+
+header{
+height:500px;
+
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1602216056096-3b40cc0c9944");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+header h1{
+font-size:60px;
+color:#ffeb3b;
+}
+
+header p{
+font-size:22px;
+}
+
+/* NAVBAR */
+
+nav{
+background:linear-gradient(90deg,#ff5722,#ff9800,#ffc107);
+padding:15px;
+text-align:center;
+position:none;
+top:0;
+}
+
+nav a{
+color:rgb(2, 2, 2);
+margin:0 18px;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:black;
+}
+
+/* SECTION */
+
+section{
+padding:60px 80px;
+}
+
+h2{
+text-align:center;
+margin-bottom:25px;
+font-size:35px;
+}
+
+/* STATES */
+
+#states ul{
+max-width:800px;
+margin:auto;
+font-size:18px;
+line-height:1.9;
+}
+
+/* CARDS */
+
+#place {
+background: #8a508f;
+border: 2px solid black;
+padding: 20px;
+margin: 20px;
+}
+
+.card-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+width:260px;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.08);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+text-align:center;
+margin:12px;
+color:#e91e63;
+}
+
+.card p{
+padding:0 15px 15px;
+text-align:center;
+font-size:14px;
+}
+
+/* CULTURE */
+
+#culture {
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    background:#bc5090;
+}
+
+#culture ul{
+max-width:800px;
+margin:auto;
+font-size:18px;
+line-height:2;
+}
+
+/* FOOD */
+
+#food{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;  
+    background:#de5a79;
+}
+
+#food ul{
+columns:2;
+max-width:700px;
+margin:auto;
+font-size:18px;
+}
+
+/* GALLERY */
+
+#gallery{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    background:#ff6361;
+    text-align: start;
+}
+
+.gallery-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+#gallery-container {
+  display: flex;
+  flex-wrap: wrap;       
+  gap: 15px;             
+  justify-content: center;
+}
+
+
+.gallery-item{
+    width: 300px;
+    height: 200px;
+    position:relative;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.gallery-item img{
+width:100%;
+height:220px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.gallery-item:hover img{
+transform:scale(1.1);
+}
+
+.caption{
+position:absolute;
+bottom:0;
+width:100%;
+background:rgba(0,0,0,0.6);
+color:white;
+text-align:center;
+padding:8px;
+justify-content: center;
+}
+
+/* CONTACT */
+
+#contact{
+background: #ffa600;
+text-align:center;
+}
+
+input,textarea{
+width:60%;
+padding:12px;
+margin:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px 25px;
+background:#ff5722;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#e64a19;
+}
+
+/* FOOTER */
+
+footer{
+background:linear-gradient(90deg,#673ab7,#3f51b5);
+color:white;
+text-align:center;
+padding:20px;
+}
+
+#nav {
+    display: inline-block;
+}
+
+#about {
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    background-color: #ececec;
+}
+
+#state {
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    background-color: #58508d;
+}
+#festivals {
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    background-color: #ff8531;
+}
